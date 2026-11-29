@@ -1,0 +1,37 @@
+name: Before You Click
+slug: before-you-click
+niche: Scam awareness and everyday cybersecurity explainers
+audience: >
+  Adults 35 to 75 in the UK, US and other English-speaking countries, and the
+  adult children who worry about them. Not technical. Want calm, clear, practical help.
+tone: Calm, warm, never alarmist. Plain words. No jargon without a one-line explanation.
+tagline: "Before you click, check."
+format:
+  length_minutes: [10, 12]
+  words_per_minute: 145
+  resolution: 1920x1080
+  fps: 30
+  loudness_lufs: -14
+  captions: burned_and_srt
+visual_style: >
+  Clean explainer look: dark navy backgrounds, one accent colour (amber #F5A623),
+  simple icons and illustrated scenes, stock footage of phones, laptops, homes.
+thumbnail_style: >
+  One big face or phone screen, 3 to 4 word headline in heavy white text with
+  black outline, amber accent. High contrast, readable at phone size.
+monetization:
+  category: finance_security   # high RPM category for the scorer
+  affiliate_ideas: [password managers, identity protection, call blockers]
+seed_topics:
+  - AI voice cloning scams
+  - fake delivery texts (smishing)
+  - tax refund scams
+  - pig butchering romance investment scams
+  - account security checklist
+  - QR code scams
+  - fake job offers
+  - tech support pop ups
+compliance:
+  - Every statistic needs a source in the research notes before narration.
+  - Never name or show real victims without permission.
+  - Do not demonstrate how to commit fraud; explain how to recognise and stop it.

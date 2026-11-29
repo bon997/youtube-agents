@@ -1,0 +1,16 @@
+# Your local music library. Put the audio files in this folder (they are gitignored)
+# and declare each one here, so the Copyright Guard knows its license.
+#
+# Download tracks from the YouTube Audio Library (studio.youtube.com -> Audio library)
+# or Pixabay Music (pixabay.com/music). Note whether attribution is required.
+#
+# tracks:
+#   - file: calm-tension.mp3
+#     title: Calm Tension
+#     artist: Some Artist
+#     source: youtube_audio_library      # or pixabay_music
+#     license: youtube_audio_library     # or pixabay
+#     attribution_required: false
+#     mood: [tense, calm]
+#     url: https://studio.youtube.com/...
+tracks: []
