@@ -11,6 +11,7 @@ import numpy as np, soundfile as sf
 BASE = os.path.dirname(os.path.abspath(__file__))
 WORK = os.environ.setdefault('EP_WORK', os.path.join(BASE, 'work'))
 FF = os.environ.get('FFMPEG', 'ffmpeg')
+FFPROBE = os.environ.get('FFPROBE') or os.path.join(os.path.dirname(FF), os.path.basename(FF).replace('ffmpeg', 'ffprobe'))
 PY = sys.executable
 sys.path.insert(0, BASE)
 from script import SCENES
@@ -103,7 +104,7 @@ def main():
             f.write(f"file '{os.path.join(WORK, 'seg', f'{i:02d}.mp4')}'\n".replace('\\', '/'))
     vo = os.path.join(WORK, 'video_only.mp4')
     run([FF, '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', os.path.join(WORK, 'concat.txt'), '-c', 'copy', vo])
-    vd = float(subprocess.run([FF.replace('ffmpeg', 'ffprobe'), '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', vo],
+    vd = float(subprocess.run([FFPROBE, '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', vo],
                               capture_output=True, text=True).stdout.strip())
     mix(vd, TL[-1]['end'])
     final = os.path.join(outdir, 'inside-everyday-ep01-gps.mp4')
