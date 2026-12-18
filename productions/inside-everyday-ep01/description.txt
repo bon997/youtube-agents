@@ -1,0 +1,30 @@
+Your phone finds you to within a few metres, without sending a single signal to space. Here's how GPS really works: about thirty satellites, the speed of light, four distances, and a correction that only works because Einstein was right.
+
+CHAPTERS
+0:00 How does it know?
+0:23 The GPS satellites
+0:42 Your phone only listens
+0:59 What the satellites say
+1:15 Time becomes distance
+1:36 Trilateration: circles that find you
+1:55 Why you need a fourth satellite
+2:20 Why billionths of a second matter
+2:38 Einstein and the satellite clocks
+3:04 10 km of error per day
+3:31 How your phone gets help indoors
+3:59 How accurate is it?
+4:24 Who can see your location?
+4:42 Recap in three steps
+
+SOURCES
+GPS space segment (GPS.gov): https://www.gps.gov/systems/gps/space/
+GPS accuracy (GPS.gov): https://www.gps.gov/systems/gps/performance/accuracy/
+Relativity and GPS (Ohio State University, Prof. R. Pogge): https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps
+Number of working GPS satellites, late 2026 (KeepTrack, citing the US Coast Guard Navigation Center): https://keeptrack.space/live-count/how-many-gps-satellites-are-there
+
+What everyday thing should we explain next? Tell us in the comments.
+
+Inside Everyday explains the hidden science inside the things you use every day.
+Narration: AI-generated voice. Script researched and fact-checked against the sources above. Music and graphics are original.
+
+#GPS #Science #HowThingsWork

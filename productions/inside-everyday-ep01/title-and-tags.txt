@@ -1,0 +1,11 @@
+TITLE (pick one)
+1. How Your Phone Knows Exactly Where You Are (GPS Explained)   <- recommended
+2. Your Phone Never Talks to GPS Satellites. So How Does It Find You?
+3. GPS Only Works Because Einstein Was Right
+
+TAGS
+how does gps work, gps explained, how gps works on phone, how does my phone know where i am, gps satellites, trilateration, gps relativity, einstein gps, atomic clocks, assisted gps, phone location, science explained, how things work, inside everyday
+
+CATEGORY: Science & Technology
+AUDIENCE: Not made for kids
+ALTERED OR SYNTHETIC CONTENT: Yes (the narration voice is AI-generated). Tick this box in YouTube Studio.
